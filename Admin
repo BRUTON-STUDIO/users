@@ -1,5 +1,6 @@
-return {
-    { user = "SUKUNA_333857", typ = "المالك" },
-    { user = "suksh0_0", typ = "أدمن" },
-    { user = "Tiger_6565X", typ = "" }
-}
+local bruton = "SUKUNA_333857"
+local admin = {"", "Itsmolyn"}
+local vip = {"Itsmolyn", ""}
+local vipgirls = {"Itsmolyn", ""}
+
+return {bruton = bruton, admin = admin, vip = vip, vipgirls = vipgirls}
