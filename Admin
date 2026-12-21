@@ -1,6 +1,6 @@
 local bruton = "SUKUNA_333857"
 local admin = {"molyoon", "Itsmolyn"}
-local vip = {"Itsmolyn", "molyoon"}
+local vip = {"IO_I999", "molyoon"}
 local vipgirls = {"Itsmolyn", "molyoon"}
 
 return {bruton = bruton, admin = admin, vip = vip, vipgirls = vipgirls}
